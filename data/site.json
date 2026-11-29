@@ -110,10 +110,10 @@
  ],
  "values": {
   "erd": {
-   "tables": 28,
+   "tables": 29,
    "groups": {
     "master": 12,
-    "sales_and_planning": 5,
+    "sales_and_planning": 6,
     "execution": 5,
     "material_and_stock": 6
    },

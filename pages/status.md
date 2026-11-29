@@ -6,7 +6,7 @@
 
 | 계층 | 만들어진 것 | 온톨로지에 적힌 것 | 어떻게 확인하나 |
 | --- | --- | --- | --- |
-| DB 테이블 | 28 | 28 | 스키마 파일의 `CREATE TABLE` |
+| DB 테이블 | 29 | 29 | 스키마 파일의 `CREATE TABLE` |
 | API | 3 | 17 | core를 띄우면 springdoc이 내놓는 API 목록. 테스트가 `core/api-paths.txt`와 맞춰 둡니다 |
 | 에이전트의 도구 | - | 15 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
 | 설비 메시지 | - | 7 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
@@ -35,7 +35,7 @@
 | 공급사 | 기준정보 | 만들어짐 | `supplier` |  |
 | 수주 | 영업과 계획 | 만들어짐 | `sales_order`, `sales_order_line` |  |
 | 예약 | 영업과 계획 | 만들어짐 | `stock_reservation` |  |
-| 생산오더 | 영업과 계획 | 만들어짐 | `production_order` |  |
+| 생산오더 | 영업과 계획 | 만들어짐 | `production_order`, `planning_lock` |  |
 | 작업지시 | 영업과 계획 | 만들어짐 | `work_order` |  |
 | 설비 상태 | 생산 실행 | 만들어짐 | `equipment_status_log` |  |
 | 사이클 | 생산 실행 | 만들어짐 | `cycle_log` |  |

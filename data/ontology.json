@@ -232,7 +232,8 @@
    "planned": false,
    "planned_stage": null,
    "tables": [
-    "production_order"
+    "production_order",
+    "planning_lock"
    ],
    "api": [],
    "mcp_tools": [
@@ -242,7 +243,8 @@
    "mqtt": [],
    "sse": [],
    "built_tables": [
-    "production_order"
+    "production_order",
+    "planning_lock"
    ],
    "built_apis": []
   },
