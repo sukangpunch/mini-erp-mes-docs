@@ -26,6 +26,12 @@
      "file": "pages/factory-flow.md"
     },
     {
+     "id": "master-data",
+     "title": "가상 공장의 기준정보",
+     "source": "docs/domain/master-data.md",
+     "file": "pages/master-data.md"
+    },
+    {
      "id": "erp-mes-sap",
      "title": "ERP, MES, SAP란",
      "source": "docs/domain/erp-mes-sap.md",
