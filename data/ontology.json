@@ -606,7 +606,11 @@
     "game_clock_change",
     "scheduled_job_run"
    ],
-   "api": [],
+   "api": [
+    "GET /api/game-clock",
+    "POST /api/game-clock/start",
+    "POST /api/game-clock/stop"
+   ],
    "mcp_tools": [],
    "mqtt": [
     "factory/clock"
@@ -616,7 +620,11 @@
     "game_clock_change",
     "scheduled_job_run"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/game-clock",
+    "POST /api/game-clock/start",
+    "POST /api/game-clock/stop"
+   ]
   }
  ],
  "edges": [
