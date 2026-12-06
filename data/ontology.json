@@ -24,7 +24,9 @@
     "bom",
     "item_replenishment"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/items"
+   ]
   },
   {
    "id": "Line",
@@ -138,14 +140,18 @@
    "tables": [
     "customer"
    ],
-   "api": [],
+   "api": [
+    "GET /api/customers"
+   ],
    "mcp_tools": [],
    "mqtt": [],
    "sse": [],
    "built_tables": [
     "customer"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/customers"
+   ]
   },
   {
    "id": "Supplier",
@@ -277,7 +283,9 @@
    "built_tables": [
     "work_order"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/work-orders"
+   ]
   },
   {
    "id": "EquipmentStatus",
