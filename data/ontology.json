@@ -422,7 +422,8 @@
    ],
    "mqtt": [],
    "sse": [
-    "work-order.progress"
+    "work-order.progress",
+    "equipment.progress"
    ],
    "built_tables": [
     "production_result"
