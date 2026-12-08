@@ -14,7 +14,7 @@
     "item_replenishment"
    ],
    "api": [
-    "GET /api/items"
+    "GET /api/master/items"
    ],
    "mcp_tools": [],
    "mqtt": [],
@@ -25,7 +25,7 @@
     "item_replenishment"
    ],
    "built_apis": [
-    "GET /api/items"
+    "GET /api/master/items"
    ]
   },
   {
@@ -40,8 +40,8 @@
     "line"
    ],
    "api": [
-    "GET /api/lines",
-    "GET /api/dashboard/lines"
+    "GET /api/master/lines",
+    "GET /api/mes/dashboard/lines"
    ],
    "mcp_tools": [
     "list_equipment",
@@ -66,8 +66,8 @@
     "equipment"
    ],
    "api": [
-    "GET /api/equipment",
-    "GET /api/equipment/{code}"
+    "GET /api/master/equipment",
+    "GET /api/mes/equipment-status/{code}"
    ],
    "mcp_tools": [
     "list_equipment"
@@ -96,7 +96,7 @@
     "mold_equipment"
    ],
    "api": [
-    "GET /api/molds"
+    "GET /api/master/molds"
    ],
    "mcp_tools": [],
    "mqtt": [],
@@ -141,7 +141,7 @@
     "customer"
    ],
    "api": [
-    "GET /api/customers"
+    "GET /api/master/customers"
    ],
    "mcp_tools": [],
    "mqtt": [],
@@ -150,7 +150,7 @@
     "customer"
    ],
    "built_apis": [
-    "GET /api/customers"
+    "GET /api/master/customers"
    ]
   },
   {
@@ -186,9 +186,9 @@
     "sales_order_line"
    ],
    "api": [
-    "GET /api/sales-orders",
-    "GET /api/sales-orders/{orderNo}",
-    "POST /api/sales-orders"
+    "GET /api/erp/sales-orders",
+    "GET /api/erp/sales-orders/{orderNo}",
+    "POST /api/erp/sales-orders"
    ],
    "mcp_tools": [
     "get_sales_order",
@@ -201,9 +201,9 @@
     "sales_order_line"
    ],
    "built_apis": [
-    "GET /api/sales-orders",
-    "GET /api/sales-orders/{orderNo}",
-    "POST /api/sales-orders"
+    "GET /api/erp/sales-orders",
+    "GET /api/erp/sales-orders/{orderNo}",
+    "POST /api/erp/sales-orders"
    ]
   },
   {
@@ -266,7 +266,7 @@
     "work_order"
    ],
    "api": [
-    "GET /api/work-orders"
+    "GET /api/mes/work-orders"
    ],
    "mcp_tools": [
     "list_work_orders",
@@ -284,7 +284,7 @@
     "work_order"
    ],
    "built_apis": [
-    "GET /api/work-orders"
+    "GET /api/mes/work-orders"
    ]
   },
   {
@@ -356,7 +356,7 @@
     "equipment_telemetry_1m"
    ],
    "api": [
-    "GET /api/equipment/{code}"
+    "GET /api/mes/equipment-status/{code}"
    ],
    "mcp_tools": [
     "get_telemetry_trend"
@@ -414,7 +414,7 @@
     "production_result"
    ],
    "api": [
-    "GET /api/dashboard/lines"
+    "GET /api/mes/dashboard/lines"
    ],
    "mcp_tools": [
     "list_work_orders",
@@ -509,8 +509,8 @@
     "stock_movement"
    ],
    "api": [
-    "GET /api/stock",
-    "GET /api/stock/{item}/movements"
+    "GET /api/erp/stock",
+    "GET /api/erp/stock/{item}/movements"
    ],
    "mcp_tools": [
     "get_stock",
@@ -1012,7 +1012,7 @@
    "ko": "수주 등록",
    "description": "수주를 등록한다. 수요 생성 배치가 매일 하고, 사람이 화면에서 할 수도 있다.",
    "on": "SalesOrder",
-   "api": "POST /api/sales-orders",
+   "api": "POST /api/erp/sales-orders",
    "role": "production_manager",
    "approval": "불필요"
   },

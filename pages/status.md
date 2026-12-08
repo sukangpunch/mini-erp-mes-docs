@@ -18,12 +18,12 @@
 
 | API | 객체 |
 | --- | --- |
-| `GET /api/items` | 품목 |
-| `GET /api/customers` | 고객 |
-| `GET /api/sales-orders` | 수주 |
-| `GET /api/sales-orders/{orderNo}` | 수주 |
-| `POST /api/sales-orders` | 수주 |
-| `GET /api/work-orders` | 작업지시 |
+| `GET /api/master/items` | 품목 |
+| `GET /api/master/customers` | 고객 |
+| `GET /api/erp/sales-orders` | 수주 |
+| `GET /api/erp/sales-orders/{orderNo}` | 수주 |
+| `POST /api/erp/sales-orders` | 수주 |
+| `GET /api/mes/work-orders` | 작업지시 |
 | `GET /api/stream` | 설비 상태 |
 | `GET /api/game-clock` | 게임 시계 |
 | `POST /api/game-clock/start` | 게임 시계 |
