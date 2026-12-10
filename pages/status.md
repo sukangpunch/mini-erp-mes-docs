@@ -7,7 +7,7 @@
 | 계층 | 만들어진 것 | 온톨로지에 적힌 것 | 어떻게 확인하나 |
 | --- | --- | --- | --- |
 | DB 테이블 | 31 | 31 | 스키마 파일의 `CREATE TABLE` |
-| API | 12 | 24 | core를 띄우면 springdoc이 내놓는 API 목록. 테스트가 `core/api-paths.txt`와 맞춰 둡니다 |
+| API | 14 | 26 | core를 띄우면 springdoc이 내놓는 API 목록. 테스트가 `core/api-paths.txt`와 맞춰 둡니다 |
 | 에이전트의 도구 | - | 15 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
 | 설비 메시지 | - | 8 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
 | 화면 이벤트 | - | 10 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
@@ -30,6 +30,8 @@
 | `POST /api/game-clock/stop` | 게임 시계 |
 | `GET /api/game-clock/confirmation` | 게임 시계 |
 | `POST /api/game-clock/confirmation/confirm` | 게임 시계 |
+| `GET /api/game-clock/reset` | 게임 시계 |
+| `POST /api/game-clock/reset` | 게임 시계 |
 
 ## 객체별 테이블
 
