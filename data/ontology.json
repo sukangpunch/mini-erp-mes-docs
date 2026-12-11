@@ -522,7 +522,9 @@
     "stock_balance",
     "stock_movement"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/erp/stock"
+   ]
   },
   {
    "id": "Shipment",
@@ -535,7 +537,9 @@
    "tables": [
     "shipment"
    ],
-   "api": [],
+   "api": [
+    "GET /api/erp/shipments"
+   ],
    "mcp_tools": [
     "get_sales_order"
    ],
@@ -544,7 +548,9 @@
    "built_tables": [
     "shipment"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/erp/shipments"
+   ]
   },
   {
    "id": "ChangeRequest",
