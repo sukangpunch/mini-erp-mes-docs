@@ -116,18 +116,19 @@
  ],
  "values": {
   "erd": {
-   "tables": 31,
+   "tables": 32,
    "groups": {
     "master": 12,
     "sales_and_planning": 6,
     "execution": 5,
     "material_and_stock": 6,
-    "game_clock": 2
+    "game_clock": 2,
+    "auth": 1
    },
-   "group_count": 5
+   "group_count": 6
   },
   "ontology": {
-   "objects": 25,
+   "objects": 26,
    "relations": 52,
    "tools": 15
   }
