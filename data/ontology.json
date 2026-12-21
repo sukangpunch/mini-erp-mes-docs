@@ -679,6 +679,30 @@
     "POST /api/auth/login",
     "GET /api/auth/me"
    ]
+  },
+  {
+   "id": "McpCallLog",
+   "ko": "호출 기록",
+   "description": "에이전트가 부른 MCP 도구 하나의 기록. 조회와 변경을 가리지 않고 누가, 언제(게임 시각), 무엇을 넘겼고, 결과 코드가 무엇인지 남긴다. 결과는 통째로 담지 않는다. 사람이 에이전트가 무엇을 보고 판단했는지 따라가는 데 쓴다.",
+   "isa95": null,
+   "group": "아직 ERD 에 없는 것",
+   "planned": false,
+   "planned_stage": null,
+   "tables": [
+    "mcp_call_log"
+   ],
+   "api": [
+    "GET /api/mcp/calls"
+   ],
+   "mcp_tools": [],
+   "mqtt": [],
+   "sse": [],
+   "built_tables": [
+    "mcp_call_log"
+   ],
+   "built_apis": [
+    "GET /api/mcp/calls"
+   ]
   }
  ],
  "edges": [
@@ -1043,6 +1067,13 @@
    "from": "ChangeRequest",
    "to": "WorkOrder",
    "name": "changes",
+   "ko": "",
+   "via": null
+  },
+  {
+   "from": "McpCallLog",
+   "to": "User",
+   "name": "calledBy",
    "ko": "",
    "via": null
   }
