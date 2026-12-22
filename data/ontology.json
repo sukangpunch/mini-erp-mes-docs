@@ -553,32 +553,6 @@
    ]
   },
   {
-   "id": "ChangeRequest",
-   "ko": "변경안",
-   "description": "에이전트가 올린 작업지시 변경안과 사전 검증 결과, 승인 기록. 승인된 변경안만 실행된다.",
-   "isa95": null,
-   "group": "아직 ERD 에 없는 것",
-   "planned": true,
-   "planned_stage": 3,
-   "tables": [],
-   "api": [
-    "GET /api/change-requests",
-    "GET /api/change-requests/{id}",
-    "POST /api/change-requests/{id}/approve",
-    "POST /api/change-requests/{id}/reject"
-   ],
-   "mcp_tools": [
-    "propose_work_order_change",
-    "execute_change"
-   ],
-   "mqtt": [],
-   "sse": [
-    "change-request.updated"
-   ],
-   "built_tables": [],
-   "built_apis": []
-  },
-  {
    "id": "Document",
    "ko": "문서",
    "description": "설비 매뉴얼과 작업표준서. 에이전트가 원인을 설명할 때 근거로 찾는다.",
@@ -703,6 +677,36 @@
    "built_apis": [
     "GET /api/mcp/calls"
    ]
+  },
+  {
+   "id": "ChangeRequest",
+   "ko": "변경안",
+   "description": "에이전트가 올린 작업지시 변경안과 승인 때 보여 준 미리보기, 승인 기록. 승인된 변경안만 실행된다. 등록됨이나 승인됨인 변경안은 하나뿐이고, 그동안 게임 시계는 멈춰 있다.",
+   "isa95": null,
+   "group": "아직 ERD 에 없는 것",
+   "planned": false,
+   "planned_stage": null,
+   "tables": [
+    "change_request"
+   ],
+   "api": [
+    "GET /api/change-requests",
+    "GET /api/change-requests/{id}",
+    "POST /api/change-requests/{id}/approve",
+    "POST /api/change-requests/{id}/reject"
+   ],
+   "mcp_tools": [
+    "propose_work_order_change",
+    "execute_change"
+   ],
+   "mqtt": [],
+   "sse": [
+    "change-request.updated"
+   ],
+   "built_tables": [
+    "change_request"
+   ],
+   "built_apis": []
   }
  ],
  "edges": [
@@ -1064,6 +1068,20 @@
    "via": null
   },
   {
+   "from": "McpCallLog",
+   "to": "User",
+   "name": "calledBy",
+   "ko": "",
+   "via": null
+  },
+  {
+   "from": "McpCallLog",
+   "to": "ChangeRequest",
+   "name": "about",
+   "ko": "변경 도구가 다룬 변경안",
+   "via": null
+  },
+  {
    "from": "ChangeRequest",
    "to": "WorkOrder",
    "name": "changes",
@@ -1071,9 +1089,23 @@
    "via": null
   },
   {
-   "from": "McpCallLog",
+   "from": "ChangeRequest",
+   "to": "Equipment",
+   "name": "movesTo",
+   "ko": "옮겨 갈 설비",
+   "via": null
+  },
+  {
+   "from": "ChangeRequest",
    "to": "User",
-   "name": "calledBy",
+   "name": "proposedBy",
+   "ko": "",
+   "via": null
+  },
+  {
+   "from": "ChangeRequest",
+   "to": "User",
+   "name": "decidedBy",
    "ko": "",
    "via": null
   }
@@ -1098,10 +1130,10 @@
      "step": "미리보기",
      "mcp_tool": "preview_work_order_change",
      "by": "agent",
-     "ko": "실행하지 않고 영향만 계산. 납기",
+     "ko": "실행하지 않고 영향만 계산. 납기 위험",
      "설비와 금형의 시간 겹침": null,
      "금형과 설비의 조합": null,
-     "자재 가용량": null
+     "조립과 사출의 순서": null
     },
     {
      "step": "변경안 등록",
