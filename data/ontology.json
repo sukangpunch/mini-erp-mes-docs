@@ -706,7 +706,12 @@
    "built_tables": [
     "change_request"
    ],
-   "built_apis": []
+   "built_apis": [
+    "GET /api/change-requests",
+    "GET /api/change-requests/{id}",
+    "POST /api/change-requests/{id}/approve",
+    "POST /api/change-requests/{id}/reject"
+   ]
   }
  ],
  "edges": [
