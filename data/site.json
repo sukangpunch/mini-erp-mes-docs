@@ -72,6 +72,12 @@
      "title": "ERD 설계 이유",
      "source": "docs/design/erd-decisions.md",
      "file": "pages/erd-decisions.md"
+    },
+    {
+     "id": "auth-token-decisions",
+     "title": "사람용 토큰과 에이전트용 토큰",
+     "source": "docs/design/auth-token-decisions.md",
+     "file": "pages/auth-token-decisions.md"
     }
    ]
   },

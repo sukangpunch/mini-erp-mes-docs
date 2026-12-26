@@ -631,7 +631,7 @@
   {
    "id": "User",
    "ko": "사용자",
-   "description": "로그인하는 사람. core 가 로그인을 받아 JWT 를 주고, MCP 서버와 변경안 API 가 그 JWT 를 검사한다. 변경안에는 등록한 사람과 승인하거나 거절한 사람으로 남는다. 역할은 아직 나누지 않아 유효한 JWT 면 모든 것을 할 수 있다(APV-07).",
+   "description": "로그인하는 사람. core 가 로그인을 받아 JWT 를 주고, MCP 서버와 변경안 API 가 그 JWT 를 검사한다. 변경안에는 등록한 사람과 승인하거나 거절한 사람으로 남는다. 역할은 아직 나누지 않는다. 대신 사람용 JWT 로 에이전트용 JWT 를 따로 받아 에이전트에게는 그것만 넘기고, 에이전트용 JWT 로는 승인과 거절을 할 수 없다(APV-07, AUTH-07).",
    "isa95": null,
    "group": "아직 ERD 에 없는 것",
    "planned": false,
@@ -641,6 +641,7 @@
    ],
    "api": [
     "POST /api/auth/login",
+    "POST /api/auth/agent-token",
     "GET /api/auth/me"
    ],
    "mcp_tools": [],
@@ -651,6 +652,7 @@
    ],
    "built_apis": [
     "POST /api/auth/login",
+    "POST /api/auth/agent-token",
     "GET /api/auth/me"
    ]
   },
