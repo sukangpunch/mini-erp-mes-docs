@@ -1157,7 +1157,7 @@
      "step": "실행",
      "mcp_tool": "execute_change",
      "by": "agent",
-     "ko": "승인 기록이 없으면 MCP 서버가 거부한다"
+     "ko": "승인 기록이 없으면 MCP 서버가 거부한다. 화면이 승인 결과를 실어 POST /agent/chat/{conversationId}/resume으로 이어 가면 LLM이 아니라 에이전트 그래프의 코드가 부른다"
     }
    ],
    "not_included": "수량 변경과 작업지시 취소는 넣지 않았다. 다른 구현이 끝난 뒤 다시 본다."
