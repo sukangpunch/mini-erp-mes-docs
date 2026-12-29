@@ -6,8 +6,8 @@
 
 | 계층 | 만들어진 것 | 온톨로지에 적힌 것 | 어떻게 확인하나 |
 | --- | --- | --- | --- |
-| DB 테이블 | 34 | 34 | 스키마 파일의 `CREATE TABLE` |
-| API | 24 | 31 | core를 띄우면 springdoc이 내놓는 API 목록. 테스트가 `core/api-paths.txt`와 맞춰 둡니다 |
+| DB 테이블 | 36 | 36 | 스키마 파일의 `CREATE TABLE` |
+| API | 25 | 32 | core를 띄우면 springdoc이 내놓는 API 목록. 테스트가 `core/api-paths.txt`와 맞춰 둡니다 |
 | 에이전트의 도구 | - | 15 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
 | 설비 메시지 | - | 8 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
 | 화면 이벤트 | - | 10 | 아직 확인하지 않음. 이 계층의 첫 코드가 생길 때 넣습니다 |
@@ -27,6 +27,7 @@
 | `GET /api/stream` | 설비 상태 |
 | `GET /api/erp/stock` | 재고 |
 | `GET /api/erp/shipments` | 출하 |
+| `PUT /api/document/documents` | 문서 |
 | `GET /api/game-clock` | 게임 시계 |
 | `POST /api/game-clock/start` | 게임 시계 |
 | `POST /api/game-clock/stop` | 게임 시계 |
@@ -68,7 +69,7 @@
 | 자재 투입 | 자재와 재고 | 만들어짐 | `material_charge` |  |
 | 재고 | 자재와 재고 | 만들어짐 | `stock_balance`, `stock_movement` |  |
 | 출하 | 자재와 재고 | 만들어짐 | `shipment` |  |
-| 문서 | 아직 ERD 에 없는 것 | 예정 |  |  |
+| 문서 | 문서 검색 | 만들어짐 | `document`, `document_chunk` |  |
 | 사건 | 아직 ERD 에 없는 것 | 예정 |  |  |
 | 게임 시계 | 아직 ERD 에 없는 것 | 만들어짐 | `game_clock_change`, `scheduled_job_run` |  |
 | 사용자 | 아직 ERD 에 없는 것 | 만들어짐 | `app_user` |  |
