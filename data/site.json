@@ -26,6 +26,12 @@
      "file": "pages/factory-flow.md"
     },
     {
+     "id": "users",
+     "title": "누가 쓰는가",
+     "source": "docs/domain/users.md",
+     "file": "pages/users.md"
+    },
+    {
      "id": "master-data",
      "title": "가상 공장의 기준정보",
      "source": "docs/domain/master-data.md",
